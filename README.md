@@ -42,7 +42,7 @@ This project focuses on analyzing employee attrition data to identify workforce 
 ## Dashboard Screenshots
 
 ### Tableau Dashboard
-![Tableau Dashboard](./Tableau%20Dahboard.png)
+![Tableau Dashboard](./Tableau%20Dashboard.png)
 
 ### Insights & Recommendations
 ![Insights and Recommendations](./Insights%20%26%20Recommendations.png)
