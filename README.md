@@ -27,7 +27,7 @@ This project focuses on analyzing employee attrition data to identify workforce 
 7. Business insights and recommendations
 
 ## Key Metrics
-- Total Employees: 1,470
+- Total Employees: 1,4 70
 - Employees Who Left: 237
 - Overall Attrition Rate: 16.1%
 - Retention Rate: 83.9%
@@ -37,7 +37,11 @@ This project focuses on analyzing employee attrition data to identify workforce 
 - Review overtime and workload distribution.
 - Improve career development opportunities.
 - Monitor employee satisfaction.
-- Use regular HR analytics reports to support retention decisions.
+- Use regular HR analytics reports to support retention decision
+
+## Dashboard Preview
+
+![HR Dashboard](screenshots/HR_Dashboard.png)
 
 ## Future Enhancements
 - Develop an employee attrition prediction model using Machine Learning.
