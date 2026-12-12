@@ -17,10 +17,6 @@ This project focuses on analyzing employee attrition data to identify workforce 
 - Power BI – Interactive dashboard and DAX measures
 - Tableau – Interactive data visualization
 
-## Dashboard Preview
-
-(Power BI Dashboard.png)
-
 ## Project Workflow
 1. Dataset understanding
 2. Data cleaning and preprocessing
@@ -36,8 +32,6 @@ This project focuses on analyzing employee attrition data to identify workforce 
 - Overall Attrition Rate: 16.1%
 - Retention Rate: 83.9%
 
-(Insights & Recommendations.png)
-
 ## Business Recommendations
 - Monitor departments with higher attrition.
 - Review overtime and workload distribution.
@@ -45,7 +39,16 @@ This project focuses on analyzing employee attrition data to identify workforce 
 - Monitor employee satisfaction.
 - Use regular HR analytics reports to support retention decision
 
-(Tableau Dahboard.png)
+## Dashboard Screenshots
+
+### Tableau Dashboard
+![Tableau Dashboard](./Tableau%20Dahboard.png)
+
+### Insights & Recommendations
+![Insights and Recommendations](./Insights%20%26%20Recommendations.png)
+
+### Power BI Dashboard
+![Power BI Dashboard](./Power%20BI%20Dashboard.png)
 
 
 ## Future Enhancements
